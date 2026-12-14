@@ -152,6 +152,7 @@ contact:
       url: https://www.ec.gc.ca/
       address: 4905 Dufferin Street
       city: Toronto
+      administrative_area: Ontario
       country: Canada
       email: foo@bar.ca
       ror: https://ror.org/026ny0e17
