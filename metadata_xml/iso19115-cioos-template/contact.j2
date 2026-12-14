@@ -22,6 +22,9 @@
             <cit:CI_Address>
               {{- bl.bilingual('cit:deliveryPoint', 'address', contact['organization']) -}}
               {{- bl.bilingual('cit:city', 'city', contact['organization']) -}}
+              {% if contact['organization']['administrative_area'] %}
+              {{- bl.bilingual('cit:administrativeArea', 'administrative_area', contact['organization']) -}}
+              {% endif %}
               {{- bl.bilingual('cit:country', 'country', contact['organization']) -}}
               {% if contact['organization']['email'] %}
               <cit:electronicMailAddress>
@@ -88,6 +91,9 @@
           <cit:CI_Address>
             {{- bl.bilingual('cit:deliveryPoint', 'address', contact) -}}
             {{- bl.bilingual('cit:city', 'city', contact) -}}
+            {% if contact['administrative_area'] %}
+            {{- bl.bilingual('cit:administrativeArea', 'administrative_area', contact) -}}
+            {% endif %}
             {{- bl.bilingual('cit:country', 'country', contact) -}}
             {% if contact['email'] %}
             <cit:electronicMailAddress>
